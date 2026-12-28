@@ -81,16 +81,16 @@ function init_gear_sets()
 	-- Weaponskill sets
 	-- Default set for any weaponskill that isn't any more specifically defined
 	sets.precast.WS = {ammo="Amar Cluster",
-    	head="Hiza. Somen +2",
-    	body="Anch. Cyclas +3",
+    	head="Anch. Crown +3",
+    	body="Herculean Vest",
     	hands="Anchor. Gloves +3",
     	legs="Hiza. Hizayoroi +2",
-    	feet="Anch. Gaiters +3",
+    	feet="Mummu Gamash. +2",
     	neck="Monk's Nodowa",
     	waist="Moonbow Belt",
     	left_ear="Odr Earring",
     	right_ear={ name="Bhikku Earring +2", augments={'System: 1 ID: 1676 Val: 0','Accuracy+16','Mag. Acc.+16','"Store TP"+6','STR+7 DEX+7',}},
-    	left_ring="Vehemence Ring",
+    	left_ring="Niqmaddu Ring",
     	right_ring="Mummu Ring",
     	back=gear.str_jse_back,}
 
